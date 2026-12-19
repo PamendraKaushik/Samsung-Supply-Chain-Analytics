@@ -272,19 +272,19 @@ Business Intelligence | Data Analytics | Power BI
 ## 📊 Dashboard Preview
 
 ### 1. Home
-![Home](Screenshots/Dashboard_Screenshots_01_Home.png)
+![Home](Screenshot/Dashboard_Screenshots_01_Home.png)
 
 ### 2. Executive Overview
-![Executive Overview](Screenshots/Dashboard_Screenshots_02_Executive_Overview.png)
+![Executive Overview](Screenshot/Dashboard_Screenshots_02_Executive_Overview.png)
 
 ### 3. Supplier Overview
-![Supplier Overview](Screenshots/Dashboard_Screenshots_03_Supplier_Overview.png)
+![Supplier Overview](Screenshot/Dashboard_Screenshots_03_Supplier_Overview.png)
 
 ### 4. Inventory & Production
-![Inventory & Production](Screenshots/Dashboard_Screenshots_04_Inventory_Production.png)
+![Inventory & Production](Screenshot/Dashboard_Screenshots_04_Inventory_Production.png)
 
 ### 5. Shipment & Logistics
-![Shipment & Logistics](Screenshots/Dashboard_Screenshots_05_Shipment_Logistics.png)
+![Shipment & Logistics](Screenshot/Dashboard_Screenshots_05_Shipment_Logistics.png)
 
 ### 6. Customer & Sales
-![Customer & Sales](Screenshots/Dashboard_Screenshots_06_Customer_Sales.png)
+![Customer & Sales](Screenshot/Dashboard_Screenshots_06_Customer_Sales.png)
